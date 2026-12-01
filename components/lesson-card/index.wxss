@@ -1,0 +1,58 @@
+.lesson-card {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 28rpx 24rpx;
+  box-shadow: 0 6rpx 20rpx rgba(29, 33, 41, 0.06);
+}
+.lesson-card--cancelled {
+  opacity: 0.72;
+}
+.lesson-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.lesson-card__title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1d2129;
+}
+.lesson-card__meta {
+  margin-top: 16rpx;
+  font-size: 24rpx;
+  color: #4e5969;
+}
+.lesson-card__time {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #86909c;
+}
+.lesson-card__teacher {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #86909c;
+}
+.lesson-card__actions {
+  margin-top: 24rpx;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20rpx;
+}
+.lesson-card__btn {
+  font-size: 24rpx;
+  border-radius: 999rpx;
+  line-height: 2;
+  padding: 0 28rpx;
+  margin-left: 16rpx;
+}
+.lesson-card__btn--ghost {
+  color: #4e5969;
+  background: #f7f8fa;
+}
+.lesson-card__btn--primary {
+  color: #ffffff;
+  background: #0052d9;
+}
+.lesson-card--cancelled .lesson-card__btn--ghost {
+  display: none;
+}

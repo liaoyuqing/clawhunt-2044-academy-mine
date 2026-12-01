@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/academy/mine/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "我的学习",
+    "backgroundColor": "#F3F4F6",
+    "enablePullDownRefresh": false
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

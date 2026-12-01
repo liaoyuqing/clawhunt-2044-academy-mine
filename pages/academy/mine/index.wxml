@@ -1,0 +1,82 @@
+<view class="mine">
+  <stat-card
+    completed_count="{{summary_view.completed_count}}"
+    hours="{{summary_view.hours}}"
+    is_entitlement_member="{{summary_view.is_entitlement_member}}"
+    entitlement_left="{{summary_view.entitlement_left}}"
+    entitlement_total="{{summary_view.entitlement_total}}"
+  />
+  <t-tabs value="{{active_tab}}" theme="card" split bind:change="onTabChange">
+    <t-tab-panel value="pending" label="待上课">
+      <block wx:if="{{tabs.pending.loaded}}">
+        <block wx:if="{{tabs.pending.items.length}}">
+          <view class="mine__list">
+            <lesson-card
+              wx:for="{{tabs.pending.items}}"
+              wx:key="signup_id"
+              item="{{item}}"
+              server_now="{{server_now}}"
+              undo_visible="{{undo.visible && undo.signup_id === item.signup_id}}"
+              bind:signcode="onSignCode"
+              bind:cancel="onCancel"
+              bind:undo="onUndo"
+            />
+          </view>
+          <view wx:if="{{tabs.pending.hasMore}}" class="mine__more">上滑加载更多</view>
+        </block>
+        <t-empty wx:else description="暂无待上课的场次" />
+      </block>
+      <view wx:elif="{{tabs.pending.error}}" class="mine__error">{{tabs.pending.error}}</view>
+      <t-empty wx:else description="正在加载待上课场次" />
+    </t-tab-panel>
+
+    <t-tab-panel value="records" label="学习记录">
+      <block wx:if="{{tabs.records.loaded}}">
+        <block wx:if="{{tabs.records.items.length}}">
+          <view class="mine__list">
+            <record-item
+              wx:for="{{tabs.records.items}}"
+              wx:key="record_id"
+              item="{{item}}"
+              bind:rate="onRate"
+            />
+          </view>
+          <view wx:if="{{tabs.records.hasMore}}" class="mine__more">上滑加载更多</view>
+        </block>
+        <t-empty wx:else description="暂无学习记录" />
+      </block>
+      <view wx:elif="{{tabs.records.error}}" class="mine__error">{{tabs.records.error}}</view>
+      <t-empty wx:else description="正在加载学习记录" />
+    </t-tab-panel>
+
+    <t-tab-panel value="applications" label="我的申请">
+      <block wx:if="{{tabs.applications.loaded}}">
+        <block wx:if="{{tabs.applications.items.length}}">
+          <view class="mine__list">
+            <application-item
+              wx:for="{{tabs.applications.items}}"
+              wx:key="application_id"
+              item="{{item}}"
+              bind:reapply="onReapply"
+            />
+          </view>
+          <view wx:if="{{tabs.applications.hasMore}}" class="mine__more">上滑加载更多</view>
+        </block>
+        <t-empty wx:else description="暂无申请记录" />
+      </block>
+      <view wx:elif="{{tabs.applications.error}}" class="mine__error">{{tabs.applications.error}}</view>
+      <t-empty wx:else description="正在加载申请记录" />
+    </t-tab-panel>
+  </t-tabs>
+
+  <cancel-dialog
+    visible="{{cancel.visible}}"
+    title="取消报名确认"
+    warn="{{cancel.warn}}"
+    confirm_text="{{cancel.confirm_text}}"
+    cancel_text="再想想"
+    bind:confirm="onConfirmCancel"
+    bind:cancel="onCloseCancel"
+    bind:close="onCloseCancel"
+  />
+</view>

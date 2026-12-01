@@ -1,0 +1,14 @@
+<view class="lesson-card {{cancelled ? 'lesson-card--cancelled' : ''}}">
+  <view class="lesson-card__head">
+    <text class="lesson-card__title">{{item.course_name}}</text>
+    <t-tag theme="{{status_theme}}" variant="light" size="small">{{status_label}}</t-tag>
+  </view>
+  <view class="lesson-card__meta">{{item.session_label}} · {{item.venue_name}}</view>
+  <view class="lesson-card__time">上课时间：{{time_range}}</view>
+  <view class="lesson-card__teacher">主讲：{{item.instructor_name}}</view>
+  <view class="lesson-card__actions">
+    <button wx:if="{{sign_code_open}}" class="lesson-card__btn lesson-card__btn--ghost" bind:tap="onSignCode">查看签到码</button>
+    <button wx:if="{{item.can_cancel && !cancelled}}" class="lesson-card__btn lesson-card__btn--ghost" bind:tap="onCancel">取消报名</button>
+    <button wx:if="{{undo_visible}}" class="lesson-card__btn lesson-card__btn--primary" bind:tap="onUndo">撤销取消</button>
+  </view>
+</view>

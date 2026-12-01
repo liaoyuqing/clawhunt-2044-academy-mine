@@ -1,0 +1,11 @@
+<view class="record-item">
+  <view class="record-item__head">
+    <text class="record-item__title">{{item.course_name}}</text>
+    <t-tag theme="{{status_theme}}" variant="light" size="small">{{status_label}}</t-tag>
+  </view>
+  <view class="record-item__meta">{{item.session_label}} · {{duration_text}}</view>
+  <view class="record-item__time">完成时间：{{finished_text}}</view>
+  <view class="record-item__action">
+    <button class="record-item__btn" size="mini" disabled="{{action_disabled}}" bind:tap="onAction">{{action_text}}</button>
+  </view>
+</view>

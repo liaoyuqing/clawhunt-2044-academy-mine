@@ -1,0 +1,14 @@
+<t-dialog
+  visible="{{visible}}"
+  title="{{title}}"
+  confirm-btn="{{confirm_text}}"
+  cancel-btn="{{cancel_text}}"
+  bind:confirm="onConfirm"
+  bind:cancel="onCancel"
+  bind:close="onClose"
+>
+  <view slot="content" class="cancel-dialog__body">
+    <view class="cancel-dialog__text">确定要取消该场次的报名吗？取消后该场次将不再占用你的学习名额。</view>
+    <view wx:if="{{warn}}" class="cancel-dialog__warn">{{warn}}</view>
+  </view>
+</t-dialog>

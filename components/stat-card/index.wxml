@@ -1,0 +1,18 @@
+<view class="stat-card">
+  <view class="stat-card__item">
+    <view class="stat-card__value">{{completed_count}}</view>
+    <view class="stat-card__label">本会籍期已完成门数</view>
+  </view>
+  <view class="stat-card__divider"></view>
+  <view class="stat-card__item">
+    <view class="stat-card__value">{{hours_text}}</view>
+    <view class="stat-card__label">累计学时（小时）</view>
+  </view>
+  <block wx:if="{{is_entitlement_member}}">
+    <view class="stat-card__divider"></view>
+    <view class="stat-card__item">
+      <view class="stat-card__value">{{entitlement_left}} / {{entitlement_total}}</view>
+      <view class="stat-card__label">权益剩余门数</view>
+    </view>
+  </block>
+</view>

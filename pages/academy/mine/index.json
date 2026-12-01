@@ -1,0 +1,16 @@
+{
+  "navigationBarTitleText": "我的学习",
+  "enablePullDownRefresh": true,
+  "backgroundTextStyle": "dark",
+  "onReachBottomDistance": 120,
+  "usingComponents": {
+    "t-tabs": "tdesign-miniprogram/tabs/tabs",
+    "t-tab-panel": "tdesign-miniprogram/tab-panel/tab-panel",
+    "t-empty": "tdesign-miniprogram/empty/empty",
+    "stat-card": "/components/stat-card/index",
+    "lesson-card": "/components/lesson-card/index",
+    "record-item": "/components/record-item/index",
+    "application-item": "/components/application-item/index",
+    "cancel-dialog": "/components/cancel-dialog/index"
+  }
+}

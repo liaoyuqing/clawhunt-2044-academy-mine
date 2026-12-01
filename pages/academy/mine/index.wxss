@@ -1,0 +1,34 @@
+.mine {
+  min-height: 100vh;
+  padding: 24rpx 24rpx 60rpx;
+  box-sizing: border-box;
+}
+.mine__list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+  margin-top: 24rpx;
+}
+.mine__more {
+  margin-top: 24rpx;
+  text-align: center;
+  font-size: 22rpx;
+  color: #86909c;
+}
+.mine__error {
+  margin-top: 40rpx;
+  text-align: center;
+  font-size: 26rpx;
+  color: #f53f3f;
+}
+.mine .t-tabs {
+  margin-top: 24rpx;
+  border-radius: 20rpx;
+  overflow: hidden;
+}
+.mine .t-tab-panel {
+  padding: 8rpx 0 0;
+}
+.mine .t-empty {
+  padding: 60rpx 0;
+}

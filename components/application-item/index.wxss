@@ -1,0 +1,29 @@
+.application-item {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 28rpx 24rpx;
+  box-shadow: 0 6rpx 20rpx rgba(29, 33, 41, 0.06);
+}
+.application-item__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.application-item__title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1d2129;
+}
+.application-item__time {
+  margin: 16rpx 0 24rpx;
+  font-size: 22rpx;
+  color: #86909c;
+}
+.application-item__btn {
+  margin-top: 24rpx;
+  font-size: 24rpx;
+  color: #0052d9;
+  background: #f2f3ff;
+  border-radius: 999rpx;
+  line-height: 2;
+}

@@ -1,0 +1,11 @@
+<view class="application-item">
+  <view class="application-item__head">
+    <text class="application-item__title">{{item.camp_name}}</text>
+    <t-tag theme="primary" variant="light" size="small">{{stage_label}}</t-tag>
+  </view>
+  <view class="application-item__time">提交时间：{{submitted_text}}</view>
+  <t-steps current="{{current}}" theme="primary" layout="horizontal">
+    <t-step-item wx:for="{{steps}}" wx:for-item="step" wx:key="title" title="{{step.title}}" content="{{step.content}}"></t-step-item>
+  </t-steps>
+  <button wx:if="{{item.can_reapply}}" class="application-item__btn" size="mini" bind:tap="onReapply">重新申请</button>
+</view>
