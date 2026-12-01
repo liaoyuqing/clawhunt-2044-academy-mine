@@ -24,6 +24,24 @@
 | cancel-warn.jpg | AC2 | D04BADC845174E5768112220E1C9D333 |
 | nonmember-stat.jpg | AC3 | 7E75E5ACB97564B80F0E5E57B0BCA2BB |
 
+## 截图预览
+
+![member-pending](docs/screenshots/member-pending.jpg)
+
+![member-records](docs/screenshots/member-records.jpg)
+
+![member-applications](docs/screenshots/member-applications.jpg)
+
+![empty-pending](docs/screenshots/empty-pending.jpg)
+
+![empty-records](docs/screenshots/empty-records.jpg)
+
+![empty-applications](docs/screenshots/empty-applications.jpg)
+
+![cancel-warn](docs/screenshots/cancel-warn.jpg)
+
+![nonmember-stat](docs/screenshots/nonmember-stat.jpg)
+
 ## 三、复现步骤
 
 1. 用微信开发者工具导入工程目录 `E:\AI接单\Clawhunt-4\delivery\work\2044\repo`。
